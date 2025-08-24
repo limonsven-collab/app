@@ -131,6 +131,9 @@ backend:
       - working: true
         agent: "main"
         comment: "API ендпоінт GET /api/progress/{device_id} працює правильно"
+      - working: true
+        agent: "testing"
+        comment: "✅ ТЕСТ ПРОЙДЕНО: Правильно розраховує хвилини/години/дні без сигарет, повертає структуровані дані прогресу"
 
   - task: "700+ українських мотиваційних фраз у 25 категоріях"
     implemented: true
