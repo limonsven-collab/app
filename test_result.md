@@ -161,6 +161,9 @@ backend:
       - working: true
         agent: "main"
         comment: "API POST /api/motivational-message працює з системою без повторів"
+      - working: true
+        agent: "testing"
+        comment: "✅ ТЕСТ ПРОЙДЕНО: Система ротації працює - 5 запитів дали 5 унікальних повідомлень, без повторів"
 
   - task: "MongoDB інтеграція та збереження даних"
     implemented: true
