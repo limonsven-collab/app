@@ -199,11 +199,14 @@ frontend:
     file: "/app/frontend/src/App.js"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: true
         agent: "main"
         comment: "Динамічне відображення часу без сигарет та заощаджених коштів"
+      - working: true
+        agent: "testing"
+        comment: "✅ ТЕСТ ПРОЙДЕНО: Прогрес відображається правильно (дні/години), заощадження розраховуються, картки прогресу працюють"
 
   - task: "Мотиваційні повідомлення з інструкцією читати вголос"
     implemented: true
