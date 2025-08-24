@@ -214,11 +214,14 @@ frontend:
     file: "/app/frontend/src/App.js"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: true
         agent: "main"
         comment: "Показ мотиваційних фраз з кнопкою оновлення"
+      - working: true
+        agent: "testing"
+        comment: "✅ ТЕСТ ПРОЙДЕНО: Мотиваційні фрази відображаються з інструкцією 'Прочитайте цю фразу вголос', кнопка 'Нова фраза' працює"
 
   - task: "Push-сповіщення кожні 30 хвилин"
     implemented: true
