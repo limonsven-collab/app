@@ -116,6 +116,9 @@ backend:
       - working: true
         agent: "main"
         comment: "API ендпоінт POST /api/quit-date створено та протестовано з curl"
+      - working: true
+        agent: "testing"
+        comment: "✅ ТЕСТ ПРОЙДЕНО: API правильно приймає device_id та quit_date, зберігає в MongoDB, повертає статус 200"
 
   - task: "API для отримання прогресу користувача"
     implemented: true
